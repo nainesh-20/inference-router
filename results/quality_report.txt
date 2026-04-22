@@ -1,0 +1,39 @@
+Generated: 2026-04-22T15:19:30.334897+00:00
+
+════════════════════════════════════════
+INFERENCE ROUTER — QUALITY VALIDATION
+════════════════════════════════════════
+
+ROUTING ACCURACY
+─────────────────
+Total prompts tested:     10
+Correctly routed:          10 / 10  (100%)
+Misrouted:                 0
+
+BY CATEGORY
+─────────────────
+arithmetic             2/2 correct
+factual                2/2 correct
+conversational         1/1 correct
+technical_explanation  3/3 correct
+comparative_analysis   2/2 correct
+
+TOKEN ADEQUACY
+─────────────────
+Fast mode — avg output tokens:     33  (ceiling: 150)
+Thorough mode — avg output tokens: 800  (ceiling: 800)
+Truncation warnings (fast_mode near ceiling): 0
+
+LATENCY BY MODE
+─────────────────
+Fast mode avg:     796 ms
+Thorough mode avg: 9083 ms
+Latency delta:     8288ms faster on fast_mode (91% improvement)
+
+VERDICT
+─────────────────
+Routing accuracy: 100%
+Quality signal:   STRONG
+Recommendation:   Classifier is routing reliably; keep heuristics as-is and monitor truncation warnings in production.
+
+════════════════════════════════════════

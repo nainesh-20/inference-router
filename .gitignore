@@ -7,3 +7,4 @@ results/*.csv
 results/*.html
 results/*.txt
 !results/.gitkeep
+!results/quality_report.txt
