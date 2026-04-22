@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+httpx
+streamlit
+python-dotenv
+locust

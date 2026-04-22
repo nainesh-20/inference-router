@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+venv/
+.env
+router.db
+results/*.csv
+results/*.html
+results/*.txt
+!results/.gitkeep
